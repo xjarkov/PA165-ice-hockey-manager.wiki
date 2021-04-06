@@ -2,8 +2,8 @@
 
 ### Here is our Use Case diagram
 
-todo
+![](https://github.com/jarkovic/PA165-ice-hockey-manager/blob/main/diagrams/useCase.png)
 
 ### Here is our Class diagram
 
-todo
+![](https://github.com/jarkovic/PA165-ice-hockey-manager/blob/main/diagrams/classDiagram.png)
